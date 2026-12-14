@@ -2,10 +2,12 @@
 
 A full-stack task manager for the authenticated app capstone. Build, edit, complete, search and delete tasks in your own private workspace.
 
+**Live demo:** [Open TaskFlow Pro](https://taskflow-pro-jainam.onrender.com/). Create your own account to try it. The free hosting tier may take a moment to wake up after inactivity.
+
 ## Run it locally
 
 1. Install [Node.js](https://nodejs.org/) 22 or later.
-2. Extract the ZIP and open the **taskflow-pro** folder in VS Code.
+2. Clone this repository or download and extract the ZIP. Open the project folder in a terminal.
 3. Run these commands from the directory that contains `package.json`:
 
 ```sh
@@ -42,7 +44,7 @@ Manual check: create a task in one account, open a private window, create a seco
 
 ## Deploy for the capstone
 
-This ZIP is not a live deployment. For a public URL, use a Node web service and a separate, persistent PostgreSQL database. One option is [Render for Express](https://render.com/docs/deploy-node-express-app) with [Neon PostgreSQL](https://neon.com/docs/connect/connect-from-any-app). Check the current [Render limits](https://render.com/docs/free) and [Neon plans](https://neon.com/pricing) before choosing a tier.
+The live demo uses a free Node web service and a separate persistent PostgreSQL database. To deploy your own copy, one option is [Render for Express](https://render.com/docs/deploy-node-express-app) with [Neon PostgreSQL](https://neon.com/docs/connect/connect-from-any-app). Check the current [Render limits](https://render.com/docs/free) and [Neon plans](https://neon.com/pricing) before choosing a tier.
 
 1. Push the extracted project files to a new **public** GitHub repository. Do not push `.env`, `data/` or `node_modules/`.
 2. Create a hosted PostgreSQL database. Copy the provider's PostgreSQL connection string with its SSL settings into the host's private `DATABASE_URL` environment variable.
